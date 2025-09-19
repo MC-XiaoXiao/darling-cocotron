@@ -151,6 +151,7 @@ typedef enum {
 
 @interface NSBundle (NSImage)
 - (NSString *) pathForImageResource: (NSString *) name;
+- (NSURL *) URLForImageResource:(NSString *)name;
 @end
 
 @protocol NSImageDelegate <NSObject>

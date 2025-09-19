@@ -21,6 +21,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
 #import <AppKit/NSFontManager.h>
 
 @interface NSMutableAttributedString (NSMutableString_AppKit)
+- (void) superscriptRange:(NSRange)range;
+- (void) subscriptRange:(NSRange)range;
+- (void) unscriptRange:(NSRange)range;
 - (void) fixFontAttributeInRange: (NSRange) range;
 - (void) fixParagraphStyleAttributeInRange: (NSRange) range;
 - (void) fixAttributesInRange: (NSRange) range;

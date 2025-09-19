@@ -128,6 +128,7 @@ set(AppKit_sources
 	NSSecureTextFieldCell.m
 	NSPathCell.m
 	NSWindow.m
+	NSWindowRestoration.m
 	NSAlert.m
 	NSCursor.m
 	NSFontMetric.m
@@ -423,6 +424,7 @@ set(AppKit_sources
 	NSSharingService.m
 	MacWorkspace.m
 	NSCoder+AppKit.m
+	NSObject+NSAccessibilityOverridingAttributes.m
 
 	NSMovie.m
 	NSMovieView.m

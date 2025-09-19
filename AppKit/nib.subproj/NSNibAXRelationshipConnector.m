@@ -1,6 +1,7 @@
 #import "NSNibAXRelationshipConnector.h"
 
 @interface NSNibAXAttributeConnector : NSObject
+- (id)initWithCoder:(NSCoder *)coder;
 @end
 
 @implementation NSNibAXRelationshipConnector
@@ -18,6 +19,10 @@
 @end
 
 @implementation NSNibAXAttributeConnector
+- (id)initWithCoder:(NSCoder *)coder
+{
+    return self;
+}
 
 - (NSMethodSignature *)methodSignatureForSelector:(SEL)aSelector
 {

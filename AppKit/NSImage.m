@@ -1279,4 +1279,8 @@ NSImageName const NSImageNameTouchBarVolumeUpTemplate =
                           ofType: [name pathExtension]];
 }
 
+- (NSURL *) URLForImageResource:(NSString *)name
+{
+    return [NSURL URLWithString: [self pathForImageResource: name]];
+}
 @end

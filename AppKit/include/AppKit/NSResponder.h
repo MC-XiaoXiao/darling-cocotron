@@ -171,4 +171,5 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
 - (void) moveToBeginningOfDocumentAndModifySelection:
         sender; // these aren't in OSX (can't hurt)
 
+- (void) invalidateRestorableState;
 @end

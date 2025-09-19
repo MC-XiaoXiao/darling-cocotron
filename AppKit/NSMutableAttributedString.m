@@ -23,6 +23,52 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
 #import <AppKit/NSMutableAttributedString.h>
 
 @implementation NSMutableAttributedString (NSMutableAttributedString_AppKit)
+- (void) superscriptRange: (NSRange)range
+{
+    id value;
+    int sValue;
+    NSRange effectiveRange;
+  
+    value = [self attribute: NSSuperscriptAttributeName
+		atIndex: range.location
+	    effectiveRange: &effectiveRange];
+
+    if (value != nil) {
+        sValue = [value intValue] + 1;
+    } else {
+        sValue = 1
+    }
+
+    [self addAttribute: NSSuperscriptAttributeName
+        value: [NSNumber numberWithInt: sValue]
+        range: range];
+}
+
+- (void) subscriptRange: (NSRange)range
+{
+    id value;
+    int sValue;
+    NSRange effectiveRange;
+  
+    value = [self attribute: NSSuperscriptAttributeName
+		atIndex: range.location
+	    effectiveRange: &effectiveRange];
+
+    if (value != nil) {
+        sValue = [value intValue] - 1;
+    } else {
+        sValue = -1;
+    }
+
+    [self addAttribute: NSSuperscriptAttributeName
+        value: [NSNumber numberWithInt: sValue]
+        range: range];
+}
+
+- (void) unscriptRange: (NSRange)range
+{
+    [self removeAttribute: NSSuperscriptAttributeName range: range];
+}
 
 // Looks for a substitute in the list able to display the given char
 - (NSFont *) _bestFontForCharacter: (unichar) c
